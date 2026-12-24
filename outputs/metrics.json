@@ -1,0 +1,22 @@
+{
+  "label": "DEMO SIMULATION — bukan data merchant nyata",
+  "baseline": {
+    "chats_per_week": 120,
+    "first_reply_hours": 4.0,
+    "abandoned_per_week": 22,
+    "recovered_pct": 0.0,
+    "resolution_without_human_pct": 0.0
+  },
+  "agent": {
+    "first_reply_seconds": 8,
+    "eval_pass_rate": 1.0,
+    "eval_passed": "12/12",
+    "handoff_rate_eval": 0.167,
+    "abandoned_checked": 4,
+    "recovered_simulated": 2,
+    "recovery_rate_simulated": 0.5,
+    "recovered_value_idr": 437400,
+    "time_saved_hours_per_week": 7.8
+  },
+  "interpretation": "Agent menjawab dalam detik (bukan jam), menyelesaikan 12/12 percakapan berantakan di eval (10 tanpa manusia, 2 handoff yang benar), dan mensimulasikan pemulihan checkout yang sebelumnya 0%. Angka pemulihan adalah simulasi — butuh uji A/B nyata sebelum diklaim sebagai hasil bisnis."
+}
